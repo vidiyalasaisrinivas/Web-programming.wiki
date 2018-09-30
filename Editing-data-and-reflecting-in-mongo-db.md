@@ -8,6 +8,6 @@ In app.js delete requests response from server
 
 ![delete in app.js](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/icp6/documentation/delete%20method%20in%20app.js)
 
-
+delete get method will be called 
 ![server](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/icp6/documentation/delete%20method%20in%20server.PNG)
 

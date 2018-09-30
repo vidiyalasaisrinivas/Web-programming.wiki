@@ -14,5 +14,9 @@ delete get method will be called
 first it establishes connections first ,if connection has any issues it throws error
 deletedocument will be called if it sucess
 
+![delete](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/icp6/documentation/delte%20final.PNG)
+
+deletes coresponding record from collection lesson7
+
 
 

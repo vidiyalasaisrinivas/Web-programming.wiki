@@ -13,6 +13,7 @@ Getting last name from text box
 ![Database](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/sqlite/Sql%20%203.PNG)
 
 getting database acess and appllying lastname as filter 
+deleting the coresponding record from table using delete()
 
 ![table](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/sqlite/Table.PNG)
 Employee table

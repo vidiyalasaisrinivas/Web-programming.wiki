@@ -35,5 +35,11 @@ App Screens
 
 ![employee](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/sqlite/Screenshot_2018-11-18-19-45-52_com.vijaya.sqlite.png)
 
+3) ![Details](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/sqlite/Screenshot_2018-11-18-19-47-02_com.vijaya.sqlite.png)
+
+4) ![Search](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/sqlite/Screenshot_2018-11-18-19-53-12_com.vijaya.sqlite.png)
+
+5) Delete can be known only in vedio
+
 
 

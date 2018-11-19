@@ -22,6 +22,13 @@ Employee table
 
 ![Update](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/sqlite/Update.PNG)
 
+We get the newly entered data and store them in ContentValues
+I have taken Lastname as filter
+And passed newly updated values to Update method.
 
+App Screens
+
+1)Home
+![Home](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/sqlite/Screenshot_2018-11-18-19-45-42_com.vijaya.sqlite.png)
 
 

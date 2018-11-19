@@ -1,10 +1,10 @@
 Code:[https://github.com/vidiyalasaisrinivas/Web-programming/tree/master/android/Mob%20ICP%205](code)
 
 ICP5 1st vidieo
-[https://youtu.be/rPMjYbnxKLc](First part)
+https://youtu.be/rPMjYbnxKLc
 
 continution viedio
-[https://youtu.be/7AFefVUU9PI](part 2)
+https://youtu.be/7AFefVUU9PI
 SQLite:
 
 

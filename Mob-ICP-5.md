@@ -54,6 +54,42 @@ Updation below
 8) Search after updating
  ![search after update](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/sqlite/After%20update.png)
 
+# FireBase
+
+Adding new fire base
+![New project](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/firebase/Capture.PNG)
+
+After adding json ,our credential stored in firebase as below
+
+![Credentials](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/firebase/Auth.PNG)
+
+Storing real time data
+![data](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/firebase/Database.PNG)
+
+Step 1:
+
+![Home](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/firebase/Screenshot_2018-11-18-19-41-46_com.vijaya.firebase.png)
+
+Step 2:
+Signing with existing user credentials ( created while register)
+![signin](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/firebase/Screenshot_2018-11-18-19-41-54_com.vijaya.firebase.png)
+
+![details](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/firebase/Screenshot_2018-11-18-19-42-18_com.vijaya.firebase.png)
+
+Step 3:
+
+User Logged in ,storing real time data
+
+![stroring data](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/firebase/Screenshot_2018-11-18-19-43-16_com.vijaya.firebase.png)
+
+Step 4:
+Logout is clicked
+![logout](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/firebase/Screenshot_2018-11-18-19-43-26_com.vijaya.firebase.png)
+
+navigated to home page
+![back to home page](https://github.com/vidiyalasaisrinivas/Web-programming/blob/master/android/Mob%20ICP%205/Docs/firebase/Screenshot_2018-11-18-19-43-37_com.vijaya.firebase.png)
+
+
 
 
 
